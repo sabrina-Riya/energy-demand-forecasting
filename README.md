@@ -1,6 +1,6 @@
-# ⚡ Energy Demand Forecasting & Anomaly Detection System
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a83986f6-e5f5-45d3-aa39-b8058068e270" /># ⚡ Energy Demand Forecasting & Anomaly Detection System
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/energy-demand-forecasting/blob/main/notebooks/colab_run.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sabrina-Riya/energy-demand-forecasting/blob/main/notebooks/colab_run.ipynb)
 
 An end-to-end machine-learning project that forecasts **hourly electricity demand 24 hours ahead** and flags
 **unusual demand** using forecast errors. It compares **Random Forest, XGBoost and an LSTM** against honest
@@ -110,7 +110,7 @@ energy-demand-forecasting/
 Requires **Python 3.10 – 3.12**.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/energy-demand-forecasting.git
+git clone https://github.com/sabrina-Riya/energy-demand-forecasting.git
 cd energy-demand-forecasting
 
 python -m venv .venv
@@ -140,7 +140,7 @@ python -m pytest -q                                     # run the tests (pip ins
 ## Running on Google Colab
 
 1. Push this repository to GitHub, then open `notebooks/colab_run.ipynb` in Colab (or click the badge at the top after
-   replacing `YOUR_USERNAME`).
+   replacing `sabrina-Riya`).
 2. `Runtime ▸ Change runtime type ▸ T4 GPU` (optional, speeds up the LSTM).
 3. `Runtime ▸ Run all`. The notebook clones the repo, installs dependencies, runs EDA + training, shows the figures and
    offers a zip of the results to download. The notebook was written to follow the commands above, but I could not execute
