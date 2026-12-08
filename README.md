@@ -1,6 +1,6 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a83986f6-e5f5-45d3-aa39-b8058068e270" /># ⚡ Energy Demand Forecasting & Anomaly Detection System
+# ⚡ Energy Demand Forecasting & Anomaly Detection System
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sabrina-Riya/energy-demand-forecasting/blob/main/notebooks/colab_run.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/energy-demand-forecasting/blob/main/notebooks/colab_run.ipynb)
 
 An end-to-end machine-learning project that forecasts **hourly electricity demand 24 hours ahead** and flags
 **unusual demand** using forecast errors. It compares **Random Forest, XGBoost and an LSTM** against honest
