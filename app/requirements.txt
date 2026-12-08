@@ -1,0 +1,7 @@
+# Lightweight dependencies for DEPLOYING THE DASHBOARD ONLY (e.g. Streamlit Community Cloud).
+# The dashboard reads saved results; it does not need TensorFlow/XGBoost.
+streamlit>=1.50
+plotly>=5.20
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4

@@ -1,0 +1,12 @@
+{
+  "best_model_by_validation_rmse": "lstm",
+  "horizon_hours": 24,
+  "anomaly": {
+    "model_used": "lstm",
+    "threshold": 4.0,
+    "validation_flag_rate": 0.012767897856817145,
+    "test_flagged_hours": 180,
+    "test_flag_rate": 0.012952435777505936,
+    "test_events": 39
+  }
+}

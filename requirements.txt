@@ -1,0 +1,11 @@
+# Core
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+xgboost>=2.0
+matplotlib>=3.8
+# Deep learning (Keras 3 -> TensorFlow >= 2.16). On CPU-only machines you may use `tensorflow-cpu` instead.
+tensorflow>=2.16
+# Dashboard
+streamlit>=1.50
+plotly>=5.20
